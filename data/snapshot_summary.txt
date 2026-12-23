@@ -1,5 +1,5 @@
 # Tennis DB snapshot summary
-# Generated: 2026-12-23T03:12:35.845522+00:00
+# Generated: 2026-12-23T14:39:49.307980+00:00
 # Source DB: data/tennis.db
 # Compressed: data/tennis.db.gz
 
@@ -8,7 +8,7 @@
   tournaments                   167
   matches                    17,794
   rankings_snapshots         58,914
-  api_fetch_log              89,936
+  api_fetch_log              89,942
 
 ## Latest rankings snapshot: 2026-12-23
 
